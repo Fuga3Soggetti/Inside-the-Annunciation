@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside the Annunciation: Jan van Eyck’s hidden floor</title>
+<meta name="description" content="A six-minute film inside Jan van Eyck’s Annunciation, and a proposal for the church floor hidden beneath its figures.">
+<meta property="og:title" content="Inside the Annunciation">
+<meta property="og:description" content="A six-minute film inside Jan van Eyck’s Annunciation, and a proposal for the church floor hidden beneath its figures.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0a07">
+<link rel="icon" href="img/signs/leo.webp" type="image/webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#floor">Skip to the floor</a>
+
+<header>
+  <h1>Inside the Annunciation</h1>
+  <p>A walk through Jan van Eyck’s painting of about <span class="nb">1434–1436</span>, and a proposal for the church floor hidden beneath its figures.</p>
+</header>
+
+<main>
+<section class="film" id="film" aria-label="Film">
+  <div class="screen">
+  <video id="movie" controls playsinline preload="metadata" poster="img/poster.jpg" width="1920" height="1080" aria-label="Inside the Annunciation, a film of 5 minutes 53 seconds with music, readings in Greek and Latin, and on-screen words">
+    <source src="film/inside-the-annunciation-720p.mp4" type="video/mp4" media="(max-width: 800px)">
+    <source src="film/inside-the-annunciation-1080p.mp4" type="video/mp4">
+    <a href="film/inside-the-annunciation-1080p.mp4">Download the film</a>
+  </video>
+  <button type="button" class="play" id="play" hidden><i aria-hidden="true"></i>Play the film</button>
+  </div>
+  <div class="under">
+    <div>
+    <p>5 minutes 53 seconds, with music and short readings in Greek and Latin. The words appear on screen.</p>
+    <p class="song">The music is made from <i lang="fr">Adieu, adieu mon joyeux souvenir</i>, a three-part song by Gilles Binchois, who served the same Burgundian court as van Eyck. With headphones, the tune is in the middle, the tenor on the left and the contratenor on the right.</p>
+    </div>
+    <ol class="chapters">
+<li><button type="button" data-t="17.6"><span>Luke’s words, verse by verse</span> <time>0:16</time></button></li>
+<li><button type="button" data-t="96.9"><span>Into the church</span> <time>1:36</time></button></li>
+<li><button type="button" data-t="112.0"><span>Gabriel and his greeting</span> <time>1:51</time></button></li>
+<li><button type="button" data-t="125.6"><span>Gold made from paint</span> <time>2:05</time></button></li>
+<li><button type="button" data-t="138.5"><span>Mary’s upside-down reply</span> <time>2:18</time></button></li>
+<li><button type="button" data-t="159.1"><span>Seven rays of real gold</span> <time>2:38</time></button></li>
+<li><button type="button" data-t="169.3"><span>Old and New Testament in stone</span> <time>2:49</time></button></li>
+<li><button type="button" data-t="194.8"><span>Three vanishing points</span> <time>3:14</time></button></li>
+<li><button type="button" data-t="211.8"><span>The lilies, a late idea</span> <time>3:31</time></button></li>
+<li><button type="button" data-t="224.5"><span>The painted floor</span> <time>3:44</time></button></li>
+<li><button type="button" data-t="240.2"><span>The far floor, too faint to read</span> <time>3:59</time></button></li>
+<li><button type="button" data-t="260.1"><span>The figures step aside</span> <time>4:19</time></button></li>
+<li><button type="button" data-t="272.0"><span>The floor from above</span> <time>4:31</time></button></li>
+<li><button type="button" data-t="285.0"><span>Flight over the missing scenes</span> <time>4:44</time></button></li>
+<li><button type="button" data-t="311.6"><span>Van Eyck’s own two scenes</span> <time>5:11</time></button></li>
+<li><button type="button" data-t="320.8"><span>Building out from fragments</span> <time>5:20</time></button></li>
+    </ol>
+  </div>
+</section>
+
+<section class="aside" id="floor">
+  <div class="text">
+    <h2>What Gabriel and Mary are standing on</h2>
+    <p>Van Eyck covered the church floor with Bible stories and signs of the zodiac, then set Gabriel, Mary, a vase of lilies and a footstool on top of them. Seen from above, only about a fifth of these front rows is his to see. Drag across the picture to move them out of the way.</p>
+  </div>
+  <figure class="compare" id="compare">
+    <div class="stage">
+      <img class="after gold" src="img/floor-1300.webp" srcset="img/floor-1300.webp 1300w, img/floor-2600.webp 2600w" sizes="min(100vw, 1500px)" width="3834" height="2424" alt="The same view with the figures removed and the floor completed: rows of square scenes framed by leaf borders, with zodiac signs in circles at the crossings.">
+      <img class="after blue" src="img/floor-blue-1300.webp" srcset="img/floor-blue-1300.webp 1300w, img/floor-blue-2600.webp 2600w" sizes="min(100vw, 1500px)" width="3834" height="2424" alt="" loading="lazy">
+      <img class="before" src="img/painting-1300.webp" srcset="img/painting-1300.webp 1300w, img/painting-2600.webp 2600w" sizes="min(100vw, 1500px)" width="3834" height="2424" alt="The lower part of the painting: Gabriel’s red robe, Mary’s blue mantle, a red cushion on a stool, and the floor between them.">
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <input type="range" min="0" max="100" step="0.5" value="62" aria-label="Move between the painting and the completed floor">
+    </div>
+    <figcaption>
+      <span>Left: the painting. Right: the floor completed, in the painting’s own perspective.</span>
+      <label class="switch"><input type="checkbox" id="mark"> <span>Colour our additions blue</span></label>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="plan" id="plan">
+  <div class="text">
+    <h2>The floor, from above</h2>
+    <p>Pick a scene to walk over to it. <b class="g">Gold</b> is van Eyck’s own drawing, flattened from the painting with every stroke kept. <b class="b">Blue</b> is our proposal.</p>
+    <p>The plan covers the four rows of scenes nearest to us. Van Eyck painted more behind them, visible between Gabriel’s scepter and Mary’s robe, but too small and faint to read. We left those out.</p>
+  </div>
+  <div class="explorer">
+    <div class="view">
+      <div class="stage2" id="stage">
+        <div class="sheet" id="sheet">
+          <img class="base" src="img/plan-blue.webp" width="2401" height="3101" alt="Plan of the completed floor: three columns of four scenes, with twenty circles at the crossings. An irregular gold area in the middle and lower part is van Eyck’s; the rest is blue.">
+          <button type="button" class="hot" data-s="B2" tabindex="-1" aria-hidden="true" title="Samson destroys the temple" style="left:40.283%;top:53.763%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="B1" tabindex="-1" aria-hidden="true" title="David beheads Goliath" style="left:40.283%;top:76.336%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="B3" tabindex="-1" aria-hidden="true" title="The death of Abimelech" style="left:40.283%;top:31.190%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="A2" tabindex="-1" aria-hidden="true" title="Samson slays the Philistines" style="left:11.128%;top:53.763%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="A1" tabindex="-1" aria-hidden="true" title="Delilah betrays Samson" style="left:11.128%;top:76.336%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="C1" tabindex="-1" aria-hidden="true" title="The death of Absalom" style="left:69.437%;top:76.336%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="A4" tabindex="-1" aria-hidden="true" title="Samson’s birth foretold" style="left:11.128%;top:8.616%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="B4" tabindex="-1" aria-hidden="true" title="Gideon and the fleece" style="left:40.283%;top:8.616%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="A3" tabindex="-1" aria-hidden="true" title="Samson and the lion" style="left:11.128%;top:31.190%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="C4" tabindex="-1" aria-hidden="true" title="Samuel anoints David" style="left:69.437%;top:8.616%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="C3" tabindex="-1" aria-hidden="true" title="David’s triumph" style="left:69.437%;top:31.190%;width:19.450%;height:15.060%"></button><button type="button" class="hot" data-s="C2" tabindex="-1" aria-hidden="true" title="The death of Saul" style="left:69.437%;top:53.763%;width:19.450%;height:15.060%"></button>
+        </div>
+      </div>
+      <div class="tools">
+        <button type="button" id="whole">Whole plan</button>
+        <button type="button" id="out" aria-label="Zoom out">−</button>
+        <button type="button" id="in" aria-label="Zoom in">+</button>
+        <label class="switch"><input type="checkbox" id="mark2" checked> <span>Mark ours in blue</span></label>
+      </div>
+    </div>
+    <div class="list" id="list"><section class="grp his"><h3>Van Eyck’s own, complete</h3><ul><li id="s-B2"><button type="button" class="pick" data-s="B2" data-x="0.50008" data-y="0.61293" aria-expanded="false"><span>Samson destroys the temple</span> <cite>Judges 16</cite></button><div class="more"><p>Samson wrenches the pillar while the Philistines sit at table. Medieval readers saw his death as pointing to the Crucifixion.</p></div></li><li id="s-B1"><button type="button" class="pick" data-s="B1" data-x="0.50008" data-y="0.83866" aria-expanded="false"><span>David beheads Goliath</span> <cite>1 Samuel 17</cite></button><div class="more"><p>Soldiers look on from a tent as David cuts off the giant’s head, read as Christ’s victory over the Devil.</p></div></li></ul></section><section class="grp part"><h3>Partly visible, completed by us</h3><ul><li id="s-B3"><button type="button" class="pick" data-s="B3" data-x="0.50008" data-y="0.38719" aria-expanded="false"><span>The death of Abimelech</span> <cite>Judges 9</cite></button><div class="more"><p>Only a strip shows below Mary’s robe: a row of legs, and bodies on the ground. John Ward identified the story from it. We drew the tower and the woman who drops the stone.</p></div></li><li id="s-A2"><button type="button" class="pick" data-s="A2" data-x="0.20853" data-y="0.61293" aria-expanded="false"><span>Samson slays the Philistines</span> <cite>Judges 15</cite></button><div class="more"><p>A wedge shows past the hem of Gabriel’s robe, with Samson standing over fallen men. We added his raised arm with the jawbone, and the rest of the battle.</p></div></li><li id="s-A1"><button type="button" class="pick" data-s="A1" data-x="0.20853" data-y="0.83866" aria-expanded="false"><span>Delilah betrays Samson</span> <cite>Judges 16</cite></button><div class="more"><p>Van Eyck’s seated Delilah survives at the right, with the end of the inscription. The sleeping Samson and the waiting soldiers are ours.</p></div></li><li id="s-C1"><button type="button" class="pick" data-s="C1" data-x="0.79162" data-y="0.83866" aria-expanded="false"><span>The death of Absalom</span> <cite>2 Samuel 18</cite></button><div class="more"><p>A few slivers show between the legs of the footstool. Ward read them as Absalom, caught by his hair in a tree and killed by Joab. We built the scene outward from those pieces.</p></div></li></ul></section><section class="grp ours"><h3>Hidden, proposed by us</h3><ul><li id="s-A4"><button type="button" class="pick" data-s="A4" data-x="0.20853" data-y="0.16146" aria-expanded="false"><span>Samson’s birth foretold</span> <cite>Judges 13</cite></button><div class="more"><p>An angel tells Manoah’s wife that she will have a son, the same news Gabriel brings to Mary. The inscription means “you will conceive and bear a son”.</p></div></li><li id="s-B4"><button type="button" class="pick" data-s="B4" data-x="0.50008" data-y="0.16146" aria-expanded="false"><span>Gideon and the fleece</span> <cite>Judges 6</cite></button><div class="more"><p>Gideon asks for a sign, and dew falls on the fleece alone. Medieval writers took it as an image of the Virgin conceiving.</p></div></li><li id="s-A3"><button type="button" class="pick" data-s="A3" data-x="0.20853" data-y="0.38719" aria-expanded="false"><span>Samson and the lion</span> <cite>Judges 14</cite></button><div class="more"><p>Near the vineyards of Timnah, Samson kills a lion with his bare hands. His tunic reuses van Eyck’s own lines from the temple scene.</p></div></li><li id="s-C4"><button type="button" class="pick" data-s="C4" data-x="0.79162" data-y="0.16146" aria-expanded="false"><span>Samuel anoints David</span> <cite>1 Samuel 16</cite></button><div class="more"><p>Samuel pours oil over the youngest brother while the older ones watch.</p></div></li><li id="s-C3"><button type="button" class="pick" data-s="C3" data-x="0.79162" data-y="0.38719" aria-expanded="false"><span>David’s triumph</span> <cite>1 Samuel 18</cite></button><div class="more"><p>David returns with Goliath’s head, and the women come out of the city to meet him.</p></div></li><li id="s-C2"><button type="button" class="pick" data-s="C2" data-x="0.79162" data-y="0.61293" aria-expanded="false"><span>The death of Saul</span> <cite>1 Samuel 31</cite></button><div class="more"><p>Defeated on Mount Gilboa, Saul falls on his own sword. It falls between David’s triumph and the death of his son Absalom.</p></div></li></ul></section></div>
+  </div>
+</section>
+
+<section class="signs" id="zodiac">
+  <div class="text">
+    <h2>The order of the zodiac</h2>
+    <p>The signs run down each column from the back wall towards you, then start again one column to the right: five, then four, then three. That puts Aries, the sign of late March and the Feast of the Annunciation, beneath Gabriel, and Virgo beneath Mary.</p>
+    <p>We follow John L. Ward, who worked this out in 1975. Erwin Panofsky had earlier suggested a different sequence, and the National Gallery’s catalogue advises caution about parts of Ward’s reading.</p>
+  </div>
+  <ol class="ring"><li class="hidden"><img src="img/signs/aries.webp" width="320" height="320" alt="" loading="lazy"><b>Aries</b><span>Hidden under Gabriel</span></li><li class="hidden"><img src="img/signs/taurus.webp" width="320" height="320" alt="" loading="lazy"><b>Taurus</b><span>Hidden</span></li><li class="part"><img src="img/signs/gemini.webp" width="320" height="320" alt="" loading="lazy"><b>Gemini</b><span>One edge visible</span></li><li class="his"><img src="img/signs/cancer.webp" width="320" height="320" alt="" loading="lazy"><b>Cancer</b><span>Visible, drawn as a scorpion</span></li><li class="his"><img src="img/signs/leo.webp" width="320" height="320" alt="" loading="lazy"><b>Leo</b><span>Visible</span></li><li class="hidden"><img src="img/signs/virgo.webp" width="320" height="320" alt="" loading="lazy"><b>Virgo</b><span>Hidden under Mary</span></li><li class="part"><img src="img/signs/libra.webp" width="320" height="320" alt="" loading="lazy"><b>Libra</b><span>Partly visible, a merman</span></li><li class="part"><img src="img/signs/scorpio.webp" width="320" height="320" alt="" loading="lazy"><b>Scorpio</b><span>Partly visible</span></li><li class="his"><img src="img/signs/sagittarius.webp" width="320" height="320" alt="" loading="lazy"><b>Sagittarius</b><span>Mostly visible</span></li><li class="part"><img src="img/signs/capricorn.webp" width="320" height="320" alt="" loading="lazy"><b>Capricorn</b><span>Partly visible, a goat in a shell</span></li><li class="hidden"><img src="img/signs/aquarius.webp" width="320" height="320" alt="" loading="lazy"><b>Aquarius</b><span>Only the rim shows</span></li><li class="hidden"><img src="img/signs/pisces.webp" width="320" height="320" alt="" loading="lazy"><b>Pisces</b><span>Hidden</span></li></ol>
+</section>
+
+<section class="know" id="proposal">
+  <h2>What we know, and what we made up</h2>
+  <div class="two">
+    <div class="g">
+      <h3>From the painting</h3>
+      <ul>
+        <li>Two complete scenes, and parts of four more.</li>
+        <li>Seven zodiac signs, whole or in part.</li>
+        <li>The grid, the leaf borders and the circles where they cross.</li>
+        <li>How van Eyck draws: lines that swell and break, figures that lean and overlap, very little empty sky.</li>
+      </ul>
+    </div>
+    <div class="b">
+      <h3>Our proposal</h3>
+      <ul>
+        <li>Six scenes nobody can see. We chose them by following the Bible’s order down each column, as the visible scenes do.</li>
+        <li>Everything beyond the visible edges of the four partial scenes.</li>
+        <li>Five hidden signs: Aries, Taurus, Virgo, Aquarius and Pisces.</li>
+        <li>Eight leaf rosettes. They only hold the place of circles whose subject is unknown.</li>
+      </ul>
+    </div>
+  </div>
+  <p>Van Eyck may never have planned what lies beneath the figures at all. This is a careful answer to the question “what could be there?”, not a discovery of what was. The three vanishing points in the film were measured for this project from the National Gallery’s photograph. Two separate measurements agree to within about half a centimeter on the panel, so treat them as close, not exact.</p>
+</section>
+
+<section class="end" id="sources">
+  <div>
+    <h2>Sources</h2>
+    <ul class="src">
+      <li>National Gallery of Art, Washington: <a href="https://www.nga.gov/artworks/46-annunciation">The Annunciation</a> and <a href="https://www.nga.gov/stories/articles/stories-and-symbols-jan-van-eycks-annunciation">Stories and Symbols in Jan van Eyck’s Annunciation</a></li>
+      <li>John Oliver Hand and Martha Wolff, <a href="https://www.nga.gov/content/dam/ngaweb/research/publications/pdfs/early-netherlandish-painting.pdf"><i>Early Netherlandish Painting</i></a> (National Gallery of Art, 1986)</li>
+      <li>Metropolitan Museum of Art: <a href="https://www.metmuseum.org/art/collection/search/435899">Petrus Christus, The Annunciation</a>, for Romanesque and Gothic building styles as Old and New Testament</li>
+      <li>John L. Ward, <a href="https://www.jstor.org/stable/3049370">“Hidden Symbolism in Jan van Eyck’s Annunciations”</a>, <i>Art Bulletin</i> 57 (1975)</li>
+      <li>E. Melanie Gifford, <a href="https://web.archive.org/web/20041027125252/http://www.findarticles.com/p/articles/mi_m0422/is_1_81/ai_54517311/print">“Van Eyck’s Washington <i>Annunciation</i>: Technical Evidence for Iconographic Development”</a>, <i>Art Bulletin</i>, March 1999</li>
+      <li>Carol J. Purtle, “Van Eyck’s Washington <i>Annunciation</i>: Narrative Time and Metaphoric Tradition”, <i>Art Bulletin</i>, March 1999</li>
+      <li>Erwin Panofsky, <i>Early Netherlandish Painting</i> (1953)</li>
+      <li>Gilles Simon, <a href="https://theconversation.com/the-mysterious-optical-device-jan-van-eyck-may-have-used-to-paint-his-masterpieces-new-research-166671">research on van Eyck’s perspective</a> (2021), which finds several vanishing points in a regular order in other paintings by him, and argues that he used an optical device</li>
+      <li>Luke 1:26–38: Greek from the <a href="https://sblgnt.com/">SBL Greek New Testament</a> (Society of Biblical Literature and Logos Bible Software, 2010, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), Latin from the Clementine Vulgate. The English was written for the film.</li>
+      <li>Gilles Binchois, <i lang="fr">Adieu, adieu mon joyeux souvenir</i>: read from John Stainer, <a href="https://archive.org/details/dufayandhiscont00nichgoog"><i>Dufay and his Contemporaries</i></a> (1898), pages 74–76, which follows a manuscript of about 1426–1436, <a href="https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/165426">Bodleian Library, MS. Canon. Misc. 213</a></li>
+    </ul>
+    <p>Painting: Jan van Eyck, <i>The Annunciation</i>, about 1434–1436, National Gallery of Art, Washington, Andrew W. Mellon Collection. <a href="https://commons.wikimedia.org/wiki/File:Annunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg">Open-access image</a>. This project is independent of the Gallery.</p>
+    <p>The floor drawings and film were made in 2026 with Claude, an AI model by Anthropic, working under human direction. Claude also arranged Binchois’s song, added 45 short notes to its two lower parts, and generated the sound by computer. There are no recorded singers or players. The Greek and Latin readings are a recorded human voice.</p>
+  </div>
+  <div>
+    <h2>Take a closer look</h2>
+    <ul class="src">
+      <li><a href="full/van-eyck-floor-complete.jpg">The completed floor, full size</a> (JPEG, 11 MB)</li>
+      <li><a href="full/van-eyck-floor-in-painting-perspective.jpg">The floor in the painting’s perspective</a> (JPEG, 4 MB)</li>
+      <li><a href="full/van-eyck-floor-key.jpg">Printable key to scenes and signs</a> (JPEG, 2 MB)</li>
+      <li><a href="film/inside-the-annunciation-1080p.mp4" download>The film</a> (MP4, 99 MB)</li>
+    </ul>
+    <details><summary>Read the film’s words</summary>
+<p><span lang="grc">Κλαύδιος καὶ Γεώργιος τοῦτο ἐποίησαν</span><br>Claude and George made this</p>
+<p lang="grc">Τὸ κατὰ Λουκᾶν εὐαγγέλιον αʹ κϛʹ–ληʹ<br><sup>κϛʹ</sup>Ἐν δὲ τῷ μηνὶ τῷ ἕκτῳ ἀπεστάλη ὁ ἄγγελος Γαβριὴλ ἀπὸ τοῦ θεοῦ εἰς πόλιν τῆς Γαλιλαίας ᾗ ὄνομα Ναζαρὲθ <sup>κζʹ</sup>πρὸς παρθένον ἐμνηστευμένην ἀνδρὶ ᾧ ὄνομα Ἰωσὴφ ἐξ οἴκου Δαυίδ, καὶ τὸ ὄνομα τῆς παρθένου Μαριάμ. <sup>κηʹ</sup>καὶ εἰσελθὼν πρὸς αὐτὴν εἶπεν· Χαῖρε, κεχαριτωμένη, ὁ κύριος μετὰ σοῦ. <sup>κθʹ</sup>ἡ δὲ ἐπὶ τῷ λόγῳ διεταράχθη καὶ διελογίζετο ποταπὸς εἴη ὁ ἀσπασμὸς οὗτος. <sup>λʹ</sup>καὶ εἶπεν ὁ ἄγγελος αὐτῇ· Μὴ φοβοῦ, Μαριάμ, εὗρες γὰρ χάριν παρὰ τῷ θεῷ· <sup>λαʹ</sup>καὶ ἰδοὺ συλλήμψῃ ἐν γαστρὶ καὶ τέξῃ υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν. <sup>λβʹ</sup>οὗτος ἔσται μέγας καὶ υἱὸς Ὑψίστου κληθήσεται, καὶ δώσει αὐτῷ κύριος ὁ θεὸς τὸν θρόνον Δαυὶδ τοῦ πατρὸς αὐτοῦ, <sup>λγʹ</sup>καὶ βασιλεύσει ἐπὶ τὸν οἶκον Ἰακὼβ εἰς τοὺς αἰῶνας, καὶ τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος. <sup>λδʹ</sup>εἶπεν δὲ Μαριὰμ πρὸς τὸν ἄγγελον· Πῶς ἔσται τοῦτο, ἐπεὶ ἄνδρα οὐ γινώσκω; <sup>λεʹ</sup>καὶ ἀποκριθεὶς ὁ ἄγγελος εἶπεν αὐτῇ· Πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σέ, καὶ δύναμις Ὑψίστου ἐπισκιάσει σοι· διὸ καὶ τὸ γεννώμενον ἅγιον κληθήσεται, υἱὸς θεοῦ· <sup>λϛʹ</sup>καὶ ἰδοὺ Ἐλισάβετ ἡ συγγενίς σου καὶ αὐτὴ συνείληφεν υἱὸν ἐν γήρει αὐτῆς, καὶ οὗτος μὴν ἕκτος ἐστὶν αὐτῇ τῇ καλουμένῃ στείρᾳ· <sup>λζʹ</sup>ὅτι οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα. <sup>ληʹ</sup>εἶπεν δὲ Μαριάμ· Ἰδοὺ ἡ δούλη κυρίου· γένοιτό μοι κατὰ τὸ ῥῆμά σου. καὶ ἀπῆλθεν ἀπ’ αὐτῆς ὁ ἄγγελος.</p>
+<p>The Gospel according to Luke 1:26–38<br><sup>26</sup>In the sixth month the angel Gabriel was sent from God to a city of Galilee named Nazareth, <sup>27</sup>to a virgin betrothed to a man named Joseph, of the house of David; and the virgin’s name was Mary. <sup>28</sup>And coming to her he said, “Hail, full of grace, the Lord is with you.” <sup>29</sup>But she was troubled at his words, and wondered what kind of greeting this might be. <sup>30</sup>And the angel said to her, “Do not be afraid, Mary, for you have found favor with God. <sup>31</sup>And see, you will conceive in your womb and bear a son, and you will call his name Jesus. <sup>32</sup>He will be great, and will be called Son of the Most High, and the Lord God will give him the throne of his father David, <sup>33</sup>and he will reign over the house of Jacob forever, and of his kingdom there will be no end.” <sup>34</sup>Mary said to the angel, “How will this be, since I do not know a man?” <sup>35</sup>The angel answered her, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you; and so the child to be born will be called holy, the Son of God. <sup>36</sup>And see, your kinswoman Elizabeth has also conceived a son in her old age, and this is the sixth month for her who was called barren. <sup>37</sup>For nothing will be impossible with God.” <sup>38</sup>And Mary said, “Behold the handmaid of the Lord. Let it be to me according to your word.” And the angel departed from her.</p>
+<p><span lang="grc"><sup>αʹ κηʹ</sup>καὶ εἰσελθὼν πρὸς αὐτὴν εἶπεν· Χαῖρε, κεχαριτωμένη, ὁ κύριος μετὰ σοῦ</span><br><i lang="la">Et ingressus angelus ad eam dixit: Ave, gratia plena: Dominus tecum</i><br><sup>1:28</sup>And coming to her he said, “Hail, full of grace, the Lord is with you.”</p>
+<p><span lang="grc"><sup>αʹ ληʹ</sup>εἶπεν δὲ Μαριάμ· Ἰδοὺ ἡ δούλη κυρίου</span><br><i lang="la">Dixit autem Maria: Ecce ancilla Domini</i><br><sup>1:38</sup>And Mary said, “Behold the handmaid of the Lord.”</p>
+<p>This painting is only about thirteen inches wide. Step closer, and it opens into a church. Van Eyck painted this around 1435. The angel Gabriel has just arrived, with impossible news for a young woman named Mary.</p>
+<p>He smiles as he speaks. His greeting hangs in the air: Ave, gratia plena. Hail, full of grace.</p>
+<p>His wings carry the eyes of peacock feathers, a medieval sign of immortality.</p>
+<p>And his gold is not gold. Jan van Eyck dragged fine strokes of black through wet yellow paint, and let our eyes do the rest.</p>
+<p>The red velvet is vermilion, with clear red glazes floated on top for depth.</p>
+<p>Mary lifts her hands. Her answer is painted upside down.</p>
+<p>Turn it over: Ecce ancilla Domini. Behold the handmaid of the Lord. It is written for God, reading from above.</p>
+<p>Her blue is ultramarine, from lapis lazuli. The best could cost more than gold, weight for weight.</p>
+<p>Only the light is real gold: seven rays of gold leaf, for the seven gifts of the Holy Spirit. The dove rides the longest ray, down to Mary.</p>
+<p>Now look up. Scholars read this building as a story too. High above are round arches, in the older Romanesque style. Here is Moses, beside one window with God alone: the Old Testament.</p>
+<p>Below, the arches turn pointed, in the newer Gothic style. Three windows stand behind Mary, for the Trinity: the New Testament. Mary is where the two worlds meet.</p>
+<p>The space feels true, but its lines don’t agree. Follow the lines of the floor, and they meet about here. The ceiling’s lines meet up here. The wall’s meet outside the picture altogether. There is no single vanishing point. How van Eyck worked is still debated.</p>
+<p>The lilies stand for Mary’s purity, and they were a late idea. He painted them over her finished robe, and over the finished floor.</p>
+<p>The vase has since turned ghostly. You can see the floor right through it.</p>
+<p>That floor changed as well. Under the paint lies a drawing of simple patterned tiles. He covered it with stories instead. Samson pulls down the temple. David beheads Goliath. To his viewers, these were promises of Christ.</p>
+<p>Look past Gabriel’s scepter. The floor runs on, all the way to the back wall. Van Eyck drew more circles and more scenes here, too small and faint to read. We left them just as he painted them.</p>
+<p>But most of the floor is hidden, under Gabriel, under Mary, and under a footstool.</p>
+<p>So we asked them to step aside.</p>
+<p>Gold is what van Eyck painted, every stroke kept. Blue is our proposal for the rest.</p>
+<p>Seen from above, he shows us only about one fifth of these front rows. For the zodiac, we followed John Ward’s order: Aries beneath Gabriel, Virgo beneath Mary.</p>
+<p>For the missing scenes, we followed the Bible’s order down each column. An angel foretells Samson’s birth. Gideon prays beside his fleece. Samson wrestles the lion.</p>
+<p>Samuel anoints David. David comes home in triumph. Saul falls on Mount Gilboa.</p>
+<p>Each was drawn by studying van Eyck’s own two complete scenes: how his lines swell and break, how his figures lean, how little sky he leaves.</p>
+<p>Here, only scraps show of what may be Absalom’s death. We built outward from them, and left every scrap alone.</p>
+<p>No one knows what van Eyck pictured beneath their feet. This is one careful answer.</p>
+<p>The next time you see the painting, imagine the invisible.</p>
+<p>Imagine the invisible.</p>
+<p>Completed floor and video made by Claude Opus 5.6. Greek and Latin readings by <span lang="grc">Γεώργιος Ἰωάννης Σμαραγδῆς</span>, George John Smaragdis.</p>
+    </details>
+  </div>
+</section>
+</main>
+<script src="floor.js"></script>
+</body>
+</html>
