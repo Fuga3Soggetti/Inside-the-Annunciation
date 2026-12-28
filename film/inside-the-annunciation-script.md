@@ -1,6 +1,6 @@
 # Inside the Annunciation: narration script
 
-Length 5:53.1. Times are minutes:seconds.
+Length 6:03.7. Times are minutes:seconds.
 
 ## The six readings
 
@@ -40,9 +40,9 @@ Everything is made from one song, Gilles Binchois’s *Adieu, adieu mon joyeux s
 - 3:14.5: held notes and bells for the vanishing points
 - 3:31.5: fiddle, organ and harp for the floor; the fiddle and harp move away at the far floor, and the tenor is left alone for the hidden part
 - 4:19.8: the whole song in three parts, fullest here
-- 4:29.2 to 5:11.8, and again from 5:21.7 to 5:28.0: the harp joins, with 45 short notes of ours added to the two lower parts, while the film shows the scenes we drew
-- 5:11.8 to 5:21.7: two parts, all his, for van Eyck’s own two scenes
-- 5:28.8: the last line, all his, as the figures come back
+- 4:30.0 to 5:16.5, and again from 5:26.3 to 5:32.6: the harp joins, with 45 short notes of ours added to the two lower parts, while the film shows the scenes we drew
+- 5:16.5 to 5:26.3: two parts, all his, for van Eyck’s own two scenes
+- 5:33.4: the last line, all his, as the figures come back
 
 ## The whole film
 
@@ -69,7 +69,7 @@ To record the rest as well, start each line at its time and finish before the en
 
 **1:51.7 – 2:00.1  Gabriel’s face and his greeting**
 
-- 1:52.3 – 1:57.5  He smiles as he speaks. His greeting hangs in the air: Ave, gratia plena.
+- 1:52.3 – 1:57.5  Gabriel smiles as he speaks. His greeting hangs in the air: Ave, gratia plena.
 - 1:57.9 – 1:59.4  Hail, full of grace.
 
 **2:00.1 – 2:05.3  The peacock-eyed wing**
@@ -159,45 +159,46 @@ To record the rest as well, start each line at its time and finish before the en
 - 4:25.6 – 4:28.7  Gold is what van Eyck painted, every stroke kept.
 - 4:29.1 – 4:30.9  Blue is our proposal for the rest.
 
-**4:31.7 – 4:44.7  The floor lifts up into a plan**
+**4:31.7 – 4:49.3  The floor lifts up into a plan; the twelve signs of the zodiac open beside it, van Eyck’s seven in gold (Gemini, Cancer, Leo, Libra, Scorpio, Sagittarius, Capricorn), then our five in blue (Aries, Taurus, Virgo, Aquarius, Pisces)**
 
-- 4:33.3 – 4:37.4  Seen from above, he shows us only about one fifth of these front rows.
-- 4:37.7 – 4:40.7  For the zodiac, we followed John Ward’s order:
-- 4:41.1 – 4:43.8  Aries beneath Gabriel, Virgo beneath Mary.
+- 4:33.3 – 4:37.7  Seen from above, van Eyck shows us only about one fifth of these front rows.
+- 4:38.1 – 4:42.5  Seven signs of the zodiac are van Eyck’s own, though some show only in part.
+- 4:42.8 – 4:47.3  We drew the five that are hidden, with Aries beneath Gabriel and Virgo beneath Mary.
 
-**4:44.7 – 5:00.1  Flight over Samson’s birth foretold, Gideon, Samson and the lion**
+**4:49.3 – 5:04.7  Flight over Samson’s birth foretold, Gideon, Samson and the lion**
 
-- 4:44.9 – 4:48.7  For the missing scenes, we followed the Bible’s order down each column.
-- 4:49.1 – 4:51.1  An angel foretells Samson’s birth.
-- 4:53.0 – 4:54.8  Gideon prays beside his fleece.
-- 4:56.8 – 4:58.4  Samson wrestles the lion.
+- 4:49.5 – 4:53.3  For the missing scenes, we followed the Bible’s order down each column.
+- 4:53.7 – 4:55.7  An angel foretells Samson’s birth.
+- 4:57.7 – 4:59.4  Gideon prays beside his fleece.
+- 5:01.4 – 5:03.0  Samson wrestles the lion.
 
-**5:00.1 – 5:11.3  Flight over Samuel, David’s triumph, Saul**
+**5:04.7 – 5:16.0  Flight over Samuel, David’s triumph, Saul**
 
-- 5:00.5 – 5:02.0  Samuel anoints David.
-- 5:04.0 – 5:05.7  David comes home in triumph.
-- 5:07.6 – 5:09.6  Saul falls on Mount Gilboa.
+- 5:05.1 – 5:06.6  Samuel anoints David.
+- 5:08.6 – 5:10.3  David comes home in triumph.
+- 5:12.3 – 5:14.3  Saul falls on Mount Gilboa.
 
-**5:11.3 – 5:20.5  Van Eyck’s own two scenes**
+**5:16.0 – 5:25.1  Van Eyck’s own two scenes**
 
-- 5:11.7 – 5:15.1  Each was drawn by studying van Eyck’s own two complete scenes:
-- 5:15.5 – 5:20.1  how his lines swell and break, how his figures lean, how little sky he leaves.
+- 5:16.4 – 5:19.8  Each was drawn by studying van Eyck’s own two complete scenes:
+- 5:20.1 – 5:24.7  how his lines swell and break, how his figures lean, how little sky he leaves.
 
-**5:20.5 – 5:28.7  His Absalom fragments; our drawing grows out from them**
+**5:25.1 – 5:33.3  His Absalom fragments; our drawing grows out from them**
 
-- 5:21.1 – 5:27.4  Here, only scraps show of what may be Absalom’s death. We built outward from them, and left every scrap alone.
+- 5:25.7 – 5:32.0  Here, only scraps show of what may be Absalom’s death. We built outward from them, and left every scrap alone.
 
-**5:28.7 – 5:34.8  The figures come back**
+**5:33.3 – 5:39.4  The figures come back**
 
-- 5:29.3 – 5:33.8  No one knows what van Eyck pictured beneath their feet. This is one careful answer.
+- 5:33.9 – 5:38.4  No one knows what van Eyck pictured beneath their feet. This is one careful answer.
 
-**5:34.8 – 5:41.1  The camera withdraws**
+**5:39.4 – 5:45.7  The camera withdraws**
 
-- 5:35.2 – 5:38.5  The next time you see the painting, imagine the invisible.
+- 5:39.8 – 5:43.1  The next time you see the painting, imagine the invisible.
 
-**5:41.1 – 5:53.1  “Imagine the invisible.” and credits**
+**5:45.7 – 6:03.7  Van Eyck’s signature writes itself in gold, with the painting’s label; then the credits**
 
-- Imagine the invisible.
+- Jan van Eyck, *The Annunciation*. Oil on canvas transferred from panel. Painted surface: 35 1/2 × 13 7/16 in.
+- Van Eyck’s signature is from his Arnolfini Portrait of 1434. It reads “Jan van Eyck was here.”
 - Completed floor and video made by Claude Opus 5.6.
 - Greek and Latin readings by Γεώργιος Ἰωάννης Σμαραγδῆς, George John Smaragdis
 
@@ -225,6 +226,9 @@ To record the rest as well, start each line at its time and finish before the en
 
 - **The music**: Gilles Binchois (about 1400–1460), *Adieu, adieu mon joyeux souvenir*, read from John Stainer, *Dufay and his Contemporaries* (1898), pages 74–76, which follows Oxford, Bodleian Library, MS. Canon. Misc. 213, copied about 1426–1436. The whole tune and nearly all of the two lower parts are his. The arrangement is ours: a tone higher, with a low held note and bells, one note of the contratenor lowered to B flat, and two beats of it left out where they clash. We also added 45 short notes to the lower parts, only where the film shows the scenes we drew. They follow his way of writing: they move by step, mostly while the other parts hold still.
 - **Luke 1:26–38**: Greek from the SBL Greek New Testament (Society of Biblical Literature and Logos Bible Software, 2010, CC BY 4.0); Latin from the Clementine Vulgate; the English was written for this film, keeping “full of grace” from the Latin that van Eyck painted.
+- **The signature**: “Johannes de eyck fuit hic 1434,” painted by van Eyck on the back wall of the Arnolfini Portrait (National Gallery, London). The Gallery’s catalogue records no signature on *The Annunciation* itself. The letters are his own, lifted from a public-domain photograph on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg); only the cracks and stains of the wall were taken away, and the color changed to gold.
+- **The painting’s label**: medium and size as given by the National Gallery of Art.
+- **“The angel Gabriel”**: Luke’s own words (1:26), and the National Gallery’s. The Bible never calls Gabriel an archangel; that title comes from church tradition.
 - **The far floor**: seen in the National Gallery image and brightened for the film. Our plan covers the four rows of scenes nearest the viewer, not these.
 
 ## What is our proposal
