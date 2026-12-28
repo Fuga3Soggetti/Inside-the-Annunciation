@@ -127,7 +127,7 @@ To record the rest as well, start each line at its time and finish before the en
 **3:31.5 – 3:39.6  The lilies over the robe**
 
 - 3:32.0 – 3:35.4  The lilies stand for Mary’s purity, and they were a late idea.
-- 3:35.8 – 3:39.3  He painted them over her finished robe, and over the finished floor.
+- 3:35.8 – 3:39.3  Van Eyck painted them over her finished robe, and over the finished floor.
 
 **3:39.6 – 3:44.2  The ghostly vase at the right edge**
 
@@ -136,7 +136,7 @@ To record the rest as well, start each line at its time and finish before the en
 **3:44.2 – 3:59.9  Low over the floor: Samson, then David and Goliath**
 
 - 3:44.6 – 3:49.3  That floor changed as well. Under the paint lies a drawing of simple patterned tiles.
-- 3:49.7 – 3:53.4  He covered it with stories instead. Samson pulls down the temple.
+- 3:49.7 – 3:53.4  Van Eyck covered it with stories instead. Samson pulls down the temple.
 - 3:55.0 – 3:56.3  David beheads Goliath.
 - 3:56.7 – 3:59.5  To his viewers, these were promises of Christ.
 
