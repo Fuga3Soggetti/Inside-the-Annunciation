@@ -138,7 +138,7 @@ To record the rest as well, start each line at its time and finish before the en
 - 3:44.6 – 3:49.3  That floor changed as well. Under the paint lies a drawing of simple patterned tiles.
 - 3:49.7 – 3:53.4  Van Eyck covered it with stories instead. Samson pulls down the temple.
 - 3:55.0 – 3:56.3  David beheads Goliath.
-- 3:56.7 – 3:59.5  To his viewers, these were promises of Christ.
+- 3:56.7 – 3:59.5  To van Eyck’s viewers, these were promises of Christ.
 
 **3:59.9 – 4:13.7  The far floor lights up between Gabriel’s scepter and Mary’s robe**
 
