@@ -35,11 +35,27 @@
   all('.pick').forEach(function (b) { picks[b.dataset.s] = b; });
   all('.hot').forEach(function (b) { hots[b.dataset.s] = b; });
 
+  /* While it moves, the sheet is scaled. Once it rests, it is laid out at its real size instead,
+     so that no browser stretches a picture it had drawn small. Both look the same, only sharper. */
+  var rest = null, calm = 0;                           // where the sheet rests at its real size, if it does
+  function lay(k) { sheet.style.width = w0 * k + 'px'; sheet.style.height = h0 * k + 'px'; }
+  function put(p, k) {
+    sheet.style.transform = 'translate(' + p.x + 'px,' + p.y + 'px)' + (k === 1 ? '' : ' scale(' + k + ')');
+    sheet.style.setProperty('--k', k);
+  }
   function draw(glide) {
+    clearTimeout(calm);
+    if (rest && !glide && rest.k === v.k) {            // dragged: only the place changes
+      rest = { x: v.x, y: v.y, k: v.k }; put(v, 1); return;
+    }
+    if (rest) { sheet.classList.remove('move'); lay(1); put(rest, rest.k); sheet.getBoundingClientRect(); rest = null; }
     sheet.classList.toggle('move', !!glide);
-    sheet.style.transform = 'translate(' + v.x + 'px,' + v.y + 'px) scale(' + v.k + ')';
-    sheet.style.setProperty('--k', v.k);
+    put(v, v.k);
     stage.classList.toggle('near', v.k > 1.04);
+    if (v.k > 1.04) calm = setTimeout(settle, glide ? 1400 : 200);
+  }
+  function settle() {
+    rest = { x: v.x, y: v.y, k: v.k }; sheet.classList.remove('move'); lay(v.k); put(v, 1);
   }
   function hold() {                                    // never lose the floor off the edge
     var sw = stage.clientWidth, sh = stage.clientHeight, w = w0 * v.k, h = h0 * v.k, m = 40;
@@ -49,7 +65,7 @@
   function size() {
     var sw = stage.clientWidth, sh = stage.clientHeight, pad = 28;
     w0 = Math.min(sw - pad, (sh - pad) * W / H); h0 = w0 * H / W;
-    sheet.style.width = w0 + 'px'; sheet.style.height = h0 + 'px';
+    clearTimeout(calm); rest = null; lay(1);
     if (open) go(open, false); else whole(false);
   }
   function whole(glide) { v.k = 1; hold(); draw(glide); }
