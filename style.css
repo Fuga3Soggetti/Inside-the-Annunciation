@@ -95,6 +95,7 @@ figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2
 
 .signs{padding-top:clamp(80px,11vw,170px)}
 .ring{list-style:none;margin:0;padding:0 var(--gut);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(20px,2.6vw,40px) clamp(10px,1.6vw,26px)}
+.how{margin:clamp(40px,6vw,84px) 0 0}.how h3{grid-row:1/span 2;font-size:1.4em}
 .ring img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%}
 .ring b{display:block;margin-top:.6rem;font-size:1.12em;line-height:1.2}
 .ring span{display:block;color:var(--soft);font-size:.88em;line-height:1.35}
@@ -119,7 +120,7 @@ summary{cursor:pointer;min-height:44px;padding:.4em 0}details p{font-size:.95em}
 
 @media (max-width:900px){
   h1{font-size:clamp(2.3rem,9.6vw,4rem)}
-  header,.text,.under,.end,.note{grid-template-columns:minmax(0,1fr)}.text p{grid-column:1}.text h2{grid-row:auto}
+  header,.text,.under,.end,.note{grid-template-columns:minmax(0,1fr)}.text p{grid-column:1}.text h2{grid-row:auto}.how h3{grid-row:auto}
   .film{padding:0}.under{padding:1rem var(--gut) 0}
   .explorer{grid-template-columns:minmax(0,1fr)}
   .view{position:sticky;top:0;z-index:3;background:var(--wall);border-bottom:1px solid var(--line)}

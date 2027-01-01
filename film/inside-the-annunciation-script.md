@@ -1,6 +1,6 @@
 # Inside the Annunciation: narration script
 
-Length 6:03.7. Times are minutes:seconds.
+Length 6:14.7. Times are minutes:seconds.
 
 ## The six readings
 
@@ -40,9 +40,9 @@ Everything is made from one song, Gilles Binchois’s *Adieu, adieu mon joyeux s
 - 3:14.5: held notes and bells for the vanishing points
 - 3:31.5: fiddle, organ and harp for the floor; the fiddle and harp move away at the far floor, and the tenor is left alone for the hidden part
 - 4:19.8: the whole song in three parts, fullest here
-- 4:30.0 to 5:16.5, and again from 5:26.3 to 5:32.6: the harp joins, with 45 short notes of ours added to the two lower parts, while the film shows the scenes we drew
-- 5:16.5 to 5:26.3: two parts, all his, for van Eyck’s own two scenes
-- 5:33.4: the last line, all his, as the figures come back
+- 4:32.0 to 5:27.5, and again from 5:37.3 to 5:43.6: the harp joins, with 45 short notes of ours added to the two lower parts, while the film shows the scenes we drew
+- 5:27.5 to 5:37.3: two parts, all his, for van Eyck’s own two scenes
+- 5:44.4: the last line, all his, as the figures come back
 
 ## The whole film
 
@@ -159,43 +159,45 @@ To record the rest as well, start each line at its time and finish before the en
 - 4:25.6 – 4:28.7  Gold is what van Eyck painted, every stroke kept.
 - 4:29.1 – 4:30.9  Blue is our proposal for the rest.
 
-**4:31.7 – 4:49.3  The floor lifts up into a plan; the twelve signs of the zodiac open beside it, van Eyck’s seven in gold (Gemini, Cancer, Leo, Libra, Scorpio, Sagittarius, Capricorn), then our five in blue (Aries, Taurus, Virgo, Aquarius, Pisces)**
+**4:31.7 – 5:00.3  The floor lifts up into a plan; the twelve signs of the zodiac open beside it, van Eyck’s eight in gold (Taurus, Gemini, Cancer, Leo, Libra, Scorpio, Sagittarius, Capricorn), then our four in blue (Aries, Virgo, Aquarius, Pisces). The view moves slowly closer while the Belles Heures is named**
 
 - 4:33.3 – 4:37.7  Seen from above, van Eyck shows us only about one fifth of these front rows.
-- 4:38.1 – 4:42.5  Seven signs of the zodiac are van Eyck’s own, though some show only in part.
-- 4:42.8 – 4:47.3  We drew the five that are hidden, with Aries beneath Gabriel and Virgo beneath Mary.
+- 4:38.1 – 4:42.3  Eight signs of the zodiac are van Eyck’s own, though most show only in part.
+- 4:42.6 – 4:47.0  We drew the four that are hidden, with Aries beneath Gabriel and Virgo beneath Mary.
+- 4:47.4 – 4:53.5  To draw the missing parts, we looked to the Belles Heures, a prayer book painted for the Duke of Berry around 1408.
+- 4:53.9 – 4:58.3  Its calendar shows all twelve signs, a generation before this painting.
 
-**4:49.3 – 5:04.7  Flight over Samson’s birth foretold, Gideon, Samson and the lion**
+**5:00.3 – 5:15.7  Flight over Samson’s birth foretold, Gideon, Samson and the lion**
 
-- 4:49.5 – 4:53.3  For the missing scenes, we followed the Bible’s order down each column.
-- 4:53.7 – 4:55.7  An angel foretells Samson’s birth.
-- 4:57.7 – 4:59.4  Gideon prays beside his fleece.
-- 5:01.4 – 5:03.0  Samson wrestles the lion.
+- 5:00.5 – 5:04.3  For the missing scenes, we followed the Bible’s order down each column.
+- 5:04.7 – 5:06.7  An angel foretells Samson’s birth.
+- 5:08.7 – 5:10.4  Gideon prays beside his fleece.
+- 5:12.4 – 5:14.0  Samson wrestles the lion.
 
-**5:04.7 – 5:16.0  Flight over Samuel, David’s triumph, Saul**
+**5:15.7 – 5:27.0  Flight over Samuel, David’s triumph, Saul**
 
-- 5:05.1 – 5:06.6  Samuel anoints David.
-- 5:08.6 – 5:10.3  David comes home in triumph.
-- 5:12.3 – 5:14.3  Saul falls on Mount Gilboa.
+- 5:16.1 – 5:17.6  Samuel anoints David.
+- 5:19.6 – 5:21.3  David comes home in triumph.
+- 5:23.3 – 5:25.3  Saul falls on Mount Gilboa.
 
-**5:16.0 – 5:25.1  Van Eyck’s own two scenes**
+**5:27.0 – 5:36.1  Van Eyck’s own two scenes**
 
-- 5:16.4 – 5:19.8  Each was drawn by studying van Eyck’s own two complete scenes:
-- 5:20.1 – 5:24.7  how his lines swell and break, how his figures lean, how little sky he leaves.
+- 5:27.4 – 5:30.8  Each was drawn by studying van Eyck’s own two complete scenes:
+- 5:31.1 – 5:35.7  how his lines swell and break, how his figures lean, how little sky he leaves.
 
-**5:25.1 – 5:33.3  His Absalom fragments; our drawing grows out from them**
+**5:36.1 – 5:44.3  His Absalom fragments; our drawing grows out from them**
 
-- 5:25.7 – 5:32.0  Here, only scraps show of what may be Absalom’s death. We built outward from them, and left every scrap alone.
+- 5:36.7 – 5:43.0  Here, only scraps show of what may be Absalom’s death. We built outward from them, and left every scrap alone.
 
-**5:33.3 – 5:39.4  The figures come back**
+**5:44.3 – 5:50.4  The figures come back**
 
-- 5:33.9 – 5:38.4  No one knows what van Eyck pictured beneath their feet. This is one careful answer.
+- 5:44.9 – 5:49.4  No one knows what van Eyck pictured beneath their feet. This is one careful answer.
 
-**5:39.4 – 5:45.7  The camera withdraws**
+**5:50.4 – 5:56.7  The camera withdraws**
 
-- 5:39.8 – 5:43.1  The next time you see the painting, imagine the invisible.
+- 5:50.8 – 5:54.1  The next time you see the painting, imagine the invisible.
 
-**5:45.7 – 6:03.7  Van Eyck’s signature writes itself in gold, with the painting’s label; then the credits**
+**5:56.7 – 6:14.7  Van Eyck’s signature writes itself in gold, with the painting’s label; then the credits**
 
 - Jan van Eyck, *The Annunciation*. Oil on canvas transferred from panel. Painted surface: 35 1/2 × 13 7/16 in.
 - Van Eyck’s signature is from his Arnolfini Portrait of 1434. It reads “Jan van Eyck was here.”
@@ -221,6 +223,7 @@ To record the rest as well, start each line at its time and finish before the en
 - **Gilles Simon, 2021** (https://theconversation.com/the-mysterious-optical-device-jan-van-eyck-may-have-used-to-paint-his-masterpieces-new-research-166671): finds several vanishing points in a regular order in other paintings by van Eyck, against the older view that he worked by eye. The reports we read do not mention the Washington picture, so the film says only that his method is debated.
 - **Carol J. Purtle, "Van Eyck’s Washington Annunciation: Narrative Time and Metaphoric Tradition," *Art Bulletin*, 1999**: the meaning of the floor and its links to the Virgin.
 - **John L. Ward, 1975**: the order of the zodiac used here. Erwin Panofsky proposed a different one; the two agree on Aries beneath Gabriel and Virgo beneath Mary, and both signs are hidden. Ward also identified the scenes read here as Absalom and Abimelech.
+- **The missing parts of the signs**: mainly the calendar of the *Belles Heures*, painted by the Limbourg brothers for the Duke of Berry in 1405–1408/9, now in the Metropolitan Museum of Art, The Cloisters (https://blog.metmuseum.org/artofillumination/manuscript-pages/folio-13r/). Libra also follows the sea-knight in a copy of *Der naturen bloeme* of about 1350 (https://commons.wikimedia.org/wiki/File:Zitiron_-_Der_naturen_bloeme_-_Jacob_van_Maerlant_-_KB_KA_16_-_111r_a1.jpg), and Scorpio a dragon-like Scorpio of 1448 (https://iconographic.warburg.sas.ac.uk/object-wpc-wid-djet). The second twin of Gemini, a merman, is our guess.
 - **The price of ultramarine**: the National Gallery says it cost more than gold by weight. Surviving prices vary: four florins an ounce in a Florentine contract of 1485 (about half the price of gold), and twelve ducats an ounce paid by Dürer in Antwerp around 1521 (about 1.4 times gold). The comparison with gold is our own arithmetic. So the film says the best could cost more.
 - **Measured for this film from the National Gallery image**: the three separate meeting points of the lines: the floor’s at Mary’s belt, the ceiling’s near the right edge just above the second-story ledge, and the left wall’s about 10 cm outside the picture on the right. Two separate measurements agree to within about half a centimeter. Also the "about one fifth" of the front rows that is van Eyck’s own (20.9 per cent of the reconstructed plan).
 
